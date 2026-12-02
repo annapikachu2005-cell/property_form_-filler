@@ -17,8 +17,10 @@ let pannelsOn, cardInfo = false;
 function changeMode(mode){
     mode=mode.replace(' ', '-')
     if (mode == "two-panels" && mode == "gallery-screen") {
-        log("add the class");
-        mian.classList = mian.classList[0] + " " + mode
+        //log("add the class");
+        //mian.classList = mian.classList[0] + " " + mode
+        //main.classList.add(mode);
+        mian.className += mode
     } else if (mode == "list-colums"){
         main.classList=""
     }
@@ -26,9 +28,10 @@ function changeMode(mode){
         main.classList=mode;
     }
 
-    if("card-icons" in main.classList){
+    if(main.classList == "card-icons" ){
             log("double-icons");
             main.classList="double-icons"
+            //main.style.gridTemplateColumns = "minmax(10rem,40rem) minmax(10rem,40rem) ";
     }
 };
 
