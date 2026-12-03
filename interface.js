@@ -11,7 +11,7 @@ let currentButton = "";
 
 let newValues = ["","list colums", "card icons", "cropping", "gallery screen", "two pannels"];
 let oldValues = ["reset selection","group description", "select description", "transfer media", "change srce/ dest", "display settings"];
-
+let halfcardPannel = true;
 let pannelsOn, cardInfo = false;
 
 function changeMode(mode){
@@ -28,12 +28,10 @@ function changeMode(mode){
         main.classList=mode;
     }
 
-    if(main.classList == "card-icons" ){
-            log("double-icons");
-            main.classList="double-icons"
-            //main.style.gridTemplateColumns = "minmax(10rem,40rem) minmax(10rem,40rem) ";
-    }
-};
+    if(main.classList == "card-icons" || main.classList=="double-icons"){
+        halfcardPannel=!halfcardPannel
+
+}};
 
 displaySettings.addEventListener("click", function(){
     for (let i = 0; i <= newValues.length - 1; i++) {
