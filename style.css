@@ -73,13 +73,13 @@ button{
     background-color: inherit;
     color: #fff;
     height: 10vh;
-    width: 7%;
+    width: 7.5%;
   border: 2px dotted #bababa;
   border-radius: 5px;
   float: left;
   text-align: center;
-    font-size:70%;
-    margin: 2.5vh;
+    font-size:clamp(0.3rem, 0.6rem, 1.2rem);
+    margin: 0.75vw;
 }
 
 button:hover{
@@ -96,14 +96,20 @@ margin-right: 7%;
     text-align: center;
 }
 
-#gallery{
+/*#gallery{
     background-color: rgb(62,63,65);
     border-bottom: 10px solid #a9d6fc;
-}
+}*/
 
 .gallery-screen #gallery{
-    height: 50vh;
+    height: 40vh;
+    background-color: rgb(62,63,65);
+    border-bottom: 10px solid #a9d6fc;
+    width:400vw;
 }
+/*.gallery-screen {
+    background-color: aqua;
+}*/
 
 .lables{
     display:grid;
@@ -130,8 +136,8 @@ justify-content: center;
 
 #menu{
     display: flex;
-flex-direction:row;
-justify-content: space-between;
+/*flex-direction:row;*/
+/*justify-content: space-between;*/
 }
 
 ul{

@@ -1,9 +1,11 @@
 let log = console.log;
 
 let displaySettings = document.getElementById("display-settings"); 
+log(displaySettings);
 let footer = document.querySelector("footer");
 let tabs = document.getElementsByClassName("tabs");
-let main = document.querySelector("ul");
+let ul = document.querySelector("ul");
+let main = document.querySelector("main");
 let bottom = document.getElementsByClassName("bottom");
 let menuNavigaton = document.getElementById("menu-navigaton");
 let buttons = document.querySelectorAll("button"); 
@@ -17,23 +19,24 @@ let pannelsOn, cardInfo = false;
 function changeMode(mode){
     mode=mode.replace(' ', '-')
     if (mode == "two-panels" && mode == "gallery-screen") {
-        //log("add the class");
-        //mian.classList = mian.classList[0] + " " + mode
-        //main.classList.add(mode);
-        mian.className += mode
+        main.classList = mode;
     } else if (mode == "list-colums"){
-        main.classList=""
+        ul.classList = ""
     }
     else{
-        main.classList=mode;
+        ul.classList = mode;
     }
 
-    if(main.classList == "card-icons" || main.classList=="double-icons"){
+    if(main.classList == "card-icons" || main.classList == "double-icons"){
         halfcardPannel=!halfcardPannel
-
-}};
+        if(halfcardPannel){ul.classList = "double-icons"}
+        else{
+            ul.classList = "card-icons"
+        };
+};
 
 displaySettings.addEventListener("click", function(){
+    log("settings");
     for (let i = 0; i <= newValues.length - 1; i++) {
         buttons[i].textContent = newValues[i];   
     }
@@ -44,7 +47,4 @@ for (let i = 0; i < buttons.length; i++) {
     currentButton.addEventListener("click", function(){
         changeMode(newValues[i]);
     });
-};
-})
-
-
+}})}
