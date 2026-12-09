@@ -17,8 +17,9 @@ let halfcardPannel = true;
 let pannelsOn, cardInfo = false;
 
 function changeMode(mode){
-    mode=mode.replace(' ', '-')
-    if (mode == "two-panels" && mode == "gallery-screen") {
+    mode = mode.replace(' ', '-')
+    if (mode == "two-pannels" || mode == "gallery-screen") {
+        log("two-pannels/gallery-screen");
         main.classList = mode;
     } else if (mode == "list-colums"){
         ul.classList = ""
@@ -33,18 +34,22 @@ function changeMode(mode){
         else{
             ul.classList = "card-icons"
         };
+    };
 };
 
 displaySettings.addEventListener("click", function(){
-    log("settings");
+    //log("settings");
     for (let i = 0; i <= newValues.length - 1; i++) {
         buttons[i].textContent = newValues[i];   
     }
 
 for (let i = 0; i < buttons.length; i++) { 
-    log(buttons[i].textContent);
+    //log(buttons[i].textContent);
         currentButton = buttons[i]
     currentButton.addEventListener("click", function(){
         changeMode(newValues[i]);
-    });
-}})}
+    })
+    }
+
+
+});
