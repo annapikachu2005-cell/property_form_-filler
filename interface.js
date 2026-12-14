@@ -1,7 +1,6 @@
 let log = console.log;
 
 let displaySettings = document.getElementById("display-settings"); 
-log(displaySettings);
 let footer = document.querySelector("footer");
 let tabs = document.getElementsByClassName("tabs");
 let ul = document.querySelector("ul");
@@ -28,7 +27,8 @@ function changeMode(mode){
         ul.classList = mode;
     }
 
-    if(main.classList == "card-icons" || main.classList == "double-icons"){
+    if(ul.classList == "card-icons" || ul.classList == "double-icons"){
+        log("cards");
         halfcardPannel=!halfcardPannel
         if(halfcardPannel){ul.classList = "double-icons"}
         else{
@@ -50,6 +50,4 @@ for (let i = 0; i < buttons.length; i++) {
         changeMode(newValues[i]);
     })
     }
-
-
 });

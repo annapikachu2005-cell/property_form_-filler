@@ -26,8 +26,14 @@ li a{
 }
 
 .card-icons{
-  gap: 1px; 
-  margin-left:10%;
+  justify-content: space-around;
+  margin-right:15%;
+  width:inherit;
+      display: grid;
+    /*grid-template-columns:minmax(0.3fr,1fr) minmax(0.3fr,1fr) minmax(0.3fr,1fr) minmax(0.3fr,1fr);*/
+    grid-template-columns:20% 20% 20% 20%;
+    margin-left: -10vw
+
 }
 
 .card-icons img {
@@ -38,7 +44,7 @@ li a{
 .card-icons li{
   display:grid;
   grid-template-rows: 75% 25%;
-  aspect-ratio: 1/1;
+  aspect-ratio: 5/6;
 }
 
 .bottom{
@@ -116,7 +122,7 @@ margin-right: 7%;
     /*font-size:70%;*/
     grid-template-rows:minmax(0.8rem,1rem) minmax(0.8rem,1rem);
     grid-template-columns: minmax(10rem,30rem);
-    font-size:clamp(0.3rem, 0.6rem, 1.2rem);
+    font-size:clamp(0.3rem, 0.65rem, 1.2rem);
     color: rgb(122, 122, 122);
 }
 
@@ -142,21 +148,26 @@ justify-content: center;
 /*justify-content: space-between;*/
 }
 
-ul{
+/*ul{
 width:inherit;
 max-height: 70vh;
-}
+}*/
 
-.card-icons{
-    display: grid;
-    grid-template-columns:minmax(6rem,20rem) minmax(6rem,20rem)  minmax(6rem,20rem) minmax(6rem,20rem);
-    margin-left: -10vw
-}
 
 .card-icons .lables{
     grid-row-start: 2;
 }
 
 .double-icons{
-    grid-template-columns:minmax(10rem,40rem) minmax(10rem,40rem);
+    display: grid;
+    grid-template-columns:50% 50%;
+}
+.double-icons li{
+  display:grid;
+  grid-template-rows: 75% 25%;
+  aspect-ratio: 5/6;
+  gap:6px;
+}
+main{
+   width: 102%;
 }
