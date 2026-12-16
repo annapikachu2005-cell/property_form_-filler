@@ -9,17 +9,20 @@ let bottom = document.getElementsByClassName("bottom");
 let menuNavigaton = document.getElementById("menu-navigaton");
 let buttons = document.querySelectorAll("button"); 
 let currentButton = "";
-
+let galleyScreen = document.getElementById("gallery");
+bottom[0].hidden = true;
 let newValues = ["","list colums", "card icons", "cropping", "gallery screen", "two pannels"];
 let oldValues = ["reset selection","group description", "select description", "transfer media", "change srce/ dest", "display settings"];
 let halfcardPannel = true;
 let pannelsOn, cardInfo = false;
-
+galleyScreen.hidden = true;
 function changeMode(mode){
     mode = mode.replace(' ', '-')
     if (mode == "two-pannels" || mode == "gallery-screen") {
         log("two-pannels/gallery-screen");
         main.classList = mode;
+    } else if (mode == "gallery-screen"){
+        galleyScreen.hidden = !galleyScreen.hidden;
     } else if (mode == "list-colums"){
         ul.classList = ""
     }
@@ -30,10 +33,12 @@ function changeMode(mode){
     if(ul.classList == "card-icons" || ul.classList == "double-icons"){
         log("cards");
         halfcardPannel=!halfcardPannel
-        if(halfcardPannel){ul.classList = "double-icons"}
+        bottom[0].hidden = !bottom[0].hidden;
+        if (halfcardPannel){ul.classList = "double-icons"}
         else{
             ul.classList = "card-icons"
-        };
+        } 
+            
     };
 };
 
