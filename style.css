@@ -150,14 +150,18 @@ justify-content: center;
 }
 
 /*ul{
-width:inherit;
+/*width:inherit;
 max-height: 70vh;
-}*/
 
+}
+*/
 
 .card-icons .lables,.double-icons .lables{
     grid-row-start: 2 ;
+    grid-template-columns: 20rem;
 }
+
+.card-icons .bottom{display: none;}
 
 .double-icons{
     display: grid;
