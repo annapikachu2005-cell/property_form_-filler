@@ -44,7 +44,7 @@ li a{
 .card-icons li{
   display:grid;
   grid-template-rows: 85% 15%;
-  aspect-ratio: 6/5;
+  aspect-ratio: 5/4;
   margin-left: 3%;
   
 }
