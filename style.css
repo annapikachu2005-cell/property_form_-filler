@@ -31,7 +31,7 @@ li a{
   width:inherit;
   display: grid;
   /*grid-template-columns:minmax(0.3fr,1fr) minmax(0.3fr,1fr) minmax(0.3fr,1fr) minmax(0.3fr,1fr);*/
-  grid-template-columns:25% 25% 25% 25%;
+  grid-template-columns:27% 27% 27% 27%;
   margin-right: 3%;
 
 }
