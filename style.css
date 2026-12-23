@@ -28,10 +28,10 @@ li a{
 .card-icons{
   justify-content: center;
   margin-right:15%;
-  width:inherit;
+  /*width:inherit;*/
   display: grid;
   /*grid-template-columns:minmax(0.3fr,1fr) minmax(0.3fr,1fr) minmax(0.3fr,1fr) minmax(0.3fr,1fr);*/
-  grid-template-columns:23% 23% 23% 23%;
+  grid-template-columns:25% 25% 25% 25%;
   margin-right: 3%;
 
 }
@@ -44,7 +44,7 @@ li a{
 .card-icons li{
   display:grid;
   grid-template-rows: 85% 15%;
-  aspect-ratio: 5/4;
+  aspect-ratio: 6/5;
   margin-left: 3%;
   
 }
@@ -150,16 +150,15 @@ justify-content: center;
 /*justify-content: space-between;*/
 }
 
-/*ul{
-/*width:inherit;
+ul{
+width:100vw;
 max-height: 70vh;
-
 }
-*/
+
 
 .card-icons .lables,.double-icons .lables{
     grid-row-start: 2 ;
-    font-size: 1.2cqh; 
+    font-size: 1.5cqh; 
 }
 
 .card-icons .bottom{display: none;}
@@ -171,7 +170,7 @@ max-height: 70vh;
 }
 .double-icons li{
   display:grid;
-  grid-template-rows: 80% 15%;
+  grid-template-rows: 85% 15%;
   aspect-ratio: 6/5; 
 }
     /*gap:2%;*/
