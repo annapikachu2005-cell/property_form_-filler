@@ -55,8 +55,8 @@ li a{
   display:flex;
   align-items:flex-start;
   /*width:120%;*/
-  margin-bottom: 10%;
-  word-break: break-all;
+  /*margin-bottom: 10%;*/
+  /*word-break: break-all;*/
 }
 
 footer{
@@ -129,8 +129,9 @@ margin-right: 7%;
 
 .options{
     display: grid;
-    grid-template-columns: 3.5rem 14rem;
+    grid-template-columns: 4rem 14rem;
     grid-auto-rows:3rem;
+    font-size: 1.2cqh; 
 }
 .tabs{
 color: #fff;
